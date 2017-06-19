@@ -25,6 +25,22 @@
 |tf.nn.conv3d|5D|5D|4D|4D|3D|
 ||[10,3,224,224,64]|[3,3,3,64,128]|[3,224,224,64]|[3,3,3,64]|[3,224,224] x 128|
 
-##### Conv-1D = ||[batch, in_width, in_channels] |[filter_width, in_channels, out_channels]|in_channels|out_channels|
-##### Conv-2D = ||[batch, in_width, in_height, in_channels]|[filer_height, filter_width, in_channels, out_channels]|in_channels|out_channels|
-##### Conv-3D = ||[batch, in_depth, in_width, in_height, in_channels]|[filter_depth, filer_height, filter_width, in_channels, out_channels]|in_channels|out_channels|
+|Input||||||
+|---|---|---|---|---|---|---|
+|tf.nn.conv1d|batch|**in_width**|in_channels||||
+|tf.nn.conv2d|batch|**in_height**|**in_width**|in_channels|||
+|tf.nn.conv3d|batch|**in_depth**|**in_height**|**in_width**|in_channels|
+
+  
+|Output||||||
+|---|---|---|---|---|---|---|
+|tf.nn.conv1d|batch|**filter_width**|out_channels||||
+|tf.nn.conv2d|batch|**filter_height**|**filter_width**|out_channels|||
+|tf.nn.conv3d|batch|**filter_depth**|**filter_height**|**filter_width**|out_channel|
+
+
+|Recap|conv direction|output shape|
+|---|---|---|
+|conv1d|only x-direction|1-dim array|
+|conv2d|x,y direction|2-dim matrix|
+|conv3d|x,y,z dirction|3-dim volume|

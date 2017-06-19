@@ -27,15 +27,15 @@
 
 |Input||||||
 |---|---|---|---|---|---|---|
-|tf.nn.conv1d|batch|**in_width**|in_channels||||
-|tf.nn.conv2d|batch|**in_height**|**in_width**|in_channels|||
+|tf.nn.conv1d|batch|**in_width**|in_channels|||
+|tf.nn.conv2d|batch|**in_height**|**in_width**|in_channels||
 |tf.nn.conv3d|batch|**in_depth**|**in_height**|**in_width**|in_channels|
 
   
 |Output||||||
 |---|---|---|---|---|---|---|
-|tf.nn.conv1d|batch|**filter_width**|out_channels||||
-|tf.nn.conv2d|batch|**filter_height**|**filter_width**|out_channels|||
+|tf.nn.conv1d|batch|**filter_width**|out_channels|||
+|tf.nn.conv2d|batch|**filter_height**|**filter_width**|out_channels||
 |tf.nn.conv3d|batch|**filter_depth**|**filter_height**|**filter_width**|out_channel|
 
 
